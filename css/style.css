@@ -101,6 +101,31 @@ h4 {
 
 }
 
+.quote {
+    margin: 25px 0;
+    padding: 5px 15px;
+    border-left: 3px solid #E75BC6;
+}
+
+.quote p {
+    font-style: italic;
+    font-size: 1.1rem;
+    margin: 0 0 10px;
+}
+
+.quote h2 {
+    font-style: italic;
+    font-size: 1.5rem;
+    margin: 0 0 10px;
+}
+
+.quote span {
+    display: block;
+    text-align: right;
+    font-size: 0.9rem;
+    color: #aaa;
+}
+
 /* Sydämet */
 .heart {
     position: absolute;

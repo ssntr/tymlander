@@ -4,7 +4,9 @@
     "year": 2026,
     "image": "img/cansansaga/thumbnail.png",
     "description": [
-        "A short description of the game."
+        "The game is currently only available in Finnish, but you can play it on itch.io in your browser!",
+        "Cansan Saga is a 2D side-scrolling point-and-click adventure game featuring a card-based combat system. It is a political satire that takes aim at the Finnish right-wing government.",
+        "A mobile version is currently in development, with a planned release ahead of the upcoming Finnish parliamentary elections in April 2027!"
     ],
     "itch": "https://ssntr.itch.io/cansansaga",
     "itchWidget": "<iframe frameborder=\"0\" src=\"https://itch.io/embed/3876064?border_width=2&amp;bg_color=ffffff&amp;fg_color=43130d&amp;link_color=ffffff&amp;border_color=633c41\" width=\"554\" height=\"169\"><a href=\"https://ssntr.itch.io/cansansaga\">Cansan Saga by ssntr</a></iframe>",

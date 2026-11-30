@@ -27,61 +27,118 @@
     </div>
   </header>
     <div class="intro">
-        <h2>Video games are a combination of creativity and technology!</h2>
+        <div class="quote">
+            <h2>By always searching for your unique point of view, everything you do becomes interesting!</h2>
+            <span>— TYmlander aka Santeri Tamlander, a cat scratch survivor</span>
+    </div>
+    <div class="dropdown">
+        <button onclick="toggleDropdown('contact')">Contact Me!</button>
+        <div class="dropdown-content" id="contact">
+            <div class="contact-container">
+            <img src="img/contact.png" alt="Contact Icon" class="contact-img">
+                <div class="contact-info">
+                <p><strong>Email:</strong> <a href="mailto:santeri.tamlander@gmail.com">santeri.tamlander@gmail.com</a></p>
+                <p><strong>Discord:</strong> ssntr</p>
+                </div>
+            </div>
 
-        <section>
-            <p>I'm Santeri Tamlander (aka TYmlander), a second-year Information and Communication Technology Engineering student majoring in Video Game Development. Before engineering studies, I worked in the fields of acting, theater, and dance. However, my lifelong passion for video games inspired me to develop my technical skills, so I could one day create video games professionally. <br><br>
-With an ever-growing foundation in programming languages, game engines, and design principles, my dream is to create innovative, engaging, and thought-provoking gaming experiences. My background in performing arts complements my technical skills, with past and present coming together to infuse creativity and collaboration into every project I undertake. After all, art is the most serious kind of play - where creativity meets purpose!</section>
+        </div>
     </div>
 
-    <h3>Past and present projects</h3>
+    <section>
+        <h3>As my studies now near completion, this page is currently undergoing a major update! All info will be elaborated on in the very near future!</h3>
+        <p>I'm a final-year ICT Engineering student majoring in Video Game Development. During my studies, I've worked on several game projects, taking on responsibilities in both development and production. I enjoy working across different areas of a project, from programming and design to coordinating people and turning ideas into something tangible. <br><br>
+Before moving into game development, I spent several years working in performing arts. That experience has shaped the way I approach creative work: I value collaboration, communication and an environment where people feel encouraged to contribute their ideas. I've also learned that bringing a shared vision to life takes commitment and consistent work from everyone involved. <br><br>
+I'm interested in the many things that make games what they are — technology, storytelling, mechanics, visuals and the people behind them. I want to keep learning, making things and working with others to bring interesting ideas to fruition!
+        </p>
+    </section>
+    </div>
+
+    <h2>Past and present projects</h2>
     <div class="projects" id="projects-container">
         <!-- Projects will be dynamically loaded here -->
     </div>
 
-        <div class="dropdown">
-            <button onclick="toggleDropdown('education')">Education</button>
-            <div class="dropdown-content" id="education">
-                <p><strong>Bachelor of Engineering: ICT</strong></p>
-                <p>Helsinki Metropolia University of Applied Sciences (08/2023 - 05/2027)</p>
-                <ul>
-                    <li>Major: Video Game Development</li>
-                    <li>Coursework: C++, C#, Python, JavaScript, SQL, Unity</li>
-                </ul>
-                <p><strong>Actor and Performance Artist</strong></p>
-                <p>Laajasalo Folk High School (08/2015 - 05/2017), Lahti Academy of Liberal and Fine Arts (08/2020 - 05/2021)</p>
-            </div>
+    <div class="dropdown">
+        <button onclick="toggleDropdown('education')">Education</button>
+        <div class="dropdown-content" id="education">
+
+            <p><strong>Bachelor of Engineering: ICT</strong></p>
+            <p>Helsinki Metropolia University of Applied Sciences (08/2023 - )</p>
+            <ul>
+                <li>Major: Video Game Development</li>
+                <li>Current GPA: 5.0 / 5.0</li>
+            </ul>
+            <br>
+            <p><strong>Performing Arts Studies</strong></p>
+            <p>Laajasalo Folk High School (08/2015 - 05/2017)</p>
+            <p>Lahti Academy of Liberal and Fine Arts (08/2020 - 05/2021)</p>
+
         </div>
+    </div>
+
+    <div class="dropdown">
+        <button onclick="toggleDropdown('skills')">Skills</button>
+        <div class="dropdown-content" id="skills">
+
+            <p><strong>Technical Skills</strong></p>
+            <ul>
+                <li>Game Engines: Unity, Godot</li>
+                <li>Programming: C#, GDScript</li>
+                <li>Coursework: C++, Rust, Python, JavaScript, HTML&CSS</li>
+            </ul>
+
+            <p><strong>Communication & Collaboration</strong></p>
+            <ul>
+                <li>Fluent in Finnish and English; conversational in Swedish</li>
+                <li>Production, team coordination and facilitation</li>
+                <li>Public speaking, presentations and event hosting</li>
+            </ul>
+
+            <p><strong>Creative Skills</strong></p>
+            <ul>
+                <li>Concept development and refinement</li>
+                <li>Storytelling and artistic expression</li>
+                <li>Turning ideas into concrete plans and projects</li>
+            </ul>
+
+        </div>
+    </div>
+
+    <div class="dropdown">
+        <button onclick="toggleDropdown('work-experience')">Work Experience</button>
+        <div class="dropdown-content" id="work-experience">
+
+            <p><strong>Actor, Performer & Event Host</strong> (2018– )</p>
+            <ul>
+                <li>Co-founder of independent theatre company Levoteatteri (2018–2024).</li>
+                <li>Hosted events for LAFKA, an interdisciplinary arts club.</li>
+                <li>Worked with several theatres and performance groups, including Ehrensvärd Society/Suomenlinna, Helsingin Kellariteatteri and Ylioppilasteatteri.</li>
+            </ul>
+            <br>
+            <p><strong>Customer Service Representative</strong>, Verkkokauppa.com (10/2018–04/2020)</p>
+            <ul>
+                <li>Provided customer service with a focus on consumer electronics.</li>
+            </ul>
+            <br>
+            <p><strong>Game Host</strong>, Vain Elämys Oy / Exit Room Helsinki (02/2016–08/2017)</p>
+            <ul>
+                <li>Designed and hosted immersive escape room experiences.</li>
+                <li>Hosted Escape the Bar, a portable escape room format brought to bar venues and corporate client premises.</li>
+            </ul>
+            <br>
+            <p><strong>Waiter & Shift Manager</strong>, Hesburger</p>
+            <p>(05/2010–09/2014, 10/2017–10/2018)</p>
+            <ul>
+                <li>Progressed from waiter to management roles, overseeing staff and restaurant operations.</li>
+            </ul>
+
+        </div>
+    </div>
 
         <div class="dropdown">
-            <button onclick="toggleDropdown('work-experience')">Other Work Experience</button>
-            <div class="dropdown-content" id="work-experience">
-                <ul>
-                    <li><strong>Customer Servant</strong>, Verkkokauppa.com (10/2018 - 04/2020)</li>
-                    <p>Provided customer service at Finland’s leading online store, with a primary focus on electronics.</p>
-                    <li><strong>Game Host</strong>, Vain Elämys Oy (Exit Room Helsinki) (02/2016 - 08/2017)</li>
-                    <p>Designed and hosted immersive escape room experiences.</p>
-                    <li><strong>Waiter, Shift Manager, Assistant Restaurant Manager</strong>, Hesburger (05/2010 - 10/2018)</li>
-                    <p>Advanced from waiter to assistant manager, overseeing staff and operations.</p>
-                </ul>
-            </div>
-        </div>
-
-        <div class="dropdown">
-            <button onclick="toggleDropdown('skills')">Skills</button>
-            <div class="dropdown-content" id="skills">
-                <ul>
-                    <li><strong>Programming:</strong> Python, JavaScript, C++, C#, Rust, SQL, Unity</li>
-                    <li><strong>Languages:</strong> English, Finnish (fluent), Swedish (communicative), German (basic)</li>
-                    <li><strong>Soft Skills:</strong> Team collaboration, creative problem-solving, leadership</li>
-                    <li><strong>Artistic:</strong> Performance art, drama and storytelling</li>
-                </ul>
-            </div>
-        </div>
-
-        <div class="dropdown">
-            <button onclick="toggleDropdown('contact')">Contact</button>
-            <div class="dropdown-content" id="contact">
+            <button onclick="toggleDropdown('contact1')">Contact Me!</button>
+            <div class="dropdown-content" id="contact1">
               <div class="contact-container">
                 <img src="img/contact.png" alt="Contact Icon" class="contact-img">
                  <div class="contact-info">
